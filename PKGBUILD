@@ -156,8 +156,13 @@ cflags=(
   -Wno-implicit-function-declaration
 )
 
-ldflags=(
-  ${LDFLAGS}
+ldflags=()
+if [[ -v "LDFLAGS" ]]; then
+  ldflags+=(
+    ${LDFLAGS}
+  )
+fi
+ldflags+=(
   # -Bstatic
   # -Bdynamic
   -s

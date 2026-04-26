@@ -21,7 +21,7 @@
 [comment]: <> (Affero License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# `mips64r5900el-ps2-elf-gcc-stage1`
+# `mips64r5900el-ps2-elf-gcc`
 
 universal recipe for
 [user repo](
